@@ -36,15 +36,15 @@
     "@elysia/jwt": "^1.4.2",
     "@getbrevo/brevo": "^6.2.0",
     "@mongodb-js/zstd": "^7.0.0",
-    "arktype": "^2.2.9",
+    "arktype": "^2.2.10",
     "bun-plugin-tailwind": "^0.1.2",
     "bytes": "^3.1.2",
     "cache-control-parser": "^2.2.0",
     "date-fns": "^4.4.0",
-    "discord-api-types": "^0.38.59",
+    "discord-api-types": "^0.38.60",
     "elysia": "^1.4.32",
     "lru-cache": "^11.5.3",
-    "mongoose": "^9.12.1",
+    "mongoose": "^9.12.2",
     "openskill": "^5.0.1",
     "randomcryp": "^2.3.1",
     "react": "^19.3.1",
@@ -55,7 +55,7 @@
   "devDependencies": {
     "@11ty/eleventy": "^3.1.8",
     "@eslint/js": "^10.0.1",
-    "@types/bun": "^1.4.4",
+    "@types/bun": "^1.4.5",
     "@types/bytes": "^3.1.6",
     "@types/react-dom": "^19.3.0",
     "axios": "^1.21.1",
@@ -67,7 +67,7 @@
     "prettier-plugin-jinja-template": "^2.2.0",
     "prettier-plugin-toml": "^4.1.0",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.72.2"
+    "typescript-eslint": "^8.73.0"
   },
   "trustedDependencies": [
     "@mongodb-js/zstd",
