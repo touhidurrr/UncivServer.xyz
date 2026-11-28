@@ -44,7 +44,7 @@
     "discord-api-types": "^0.38.60",
     "elysia": "^1.4.32",
     "lru-cache": "^11.5.3",
-    "mongoose": "^9.12.2",
+    "mongoose": "^9.13.1",
     "openskill": "^5.0.1",
     "randomcryp": "^2.3.1",
     "react": "^19.3.1",
@@ -67,7 +67,7 @@
     "prettier-plugin-jinja-template": "^2.2.0",
     "prettier-plugin-toml": "^4.1.0",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.73.0"
+    "typescript-eslint": "^8.74.0"
   },
   "trustedDependencies": [
     "@mongodb-js/zstd",
