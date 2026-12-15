@@ -3,14 +3,14 @@ import { GAME_ID_SCHEMA } from '@constants';
 import { UncivGame } from '@models/UncivGame';
 import { unpackJSON } from '@services/uncivJSON';
 import { type } from 'arktype';
-import { stringify } from 'cache-control-parser';
 import type { Elysia } from 'elysia';
+import cacheControl from 'http-cache-control';
 
-const CACHE_CONTROL = stringify({
+const CACHE_CONTROL = cacheControl({
   public: true,
   immutable: true,
-  'max-age': 10,
-  'stale-while-revalidate': 100,
+  maxAge: 10,
+  staleWhileRevalidate: 100,
 });
 
 export const jsonsRoute = (app: Elysia) =>

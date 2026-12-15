@@ -1,7 +1,7 @@
 import { type } from 'arktype';
 import bytes from 'bytes';
-import { stringify as stringifyCacheControl } from 'cache-control-parser';
 import type { APIEmbed } from 'discord-api-types/v10';
+import cacheControl from 'http-cache-control';
 
 // IsAlive
 export const IS_ALIVE = { authVersion: 1, chatVersion: 2 };
@@ -99,16 +99,16 @@ export const SUPPORT_EMBED: Readonly<APIEmbed> = {
 export const DISCORD_INVITE = 'https://discord.gg/cdDhexB6qh';
 
 // Cache control
-export const MINIMAL_CACHE_CONTROL = stringifyCacheControl({
+export const MINIMAL_CACHE_CONTROL = cacheControl({
   public: true,
   immutable: true,
-  'max-age': 7,
-  'stale-while-revalidate': 70,
+  maxAge: 7,
+  staleWhileRevalidate: 70,
 });
 
-export const NO_CACHE_CONTROL = stringifyCacheControl({
-  'no-store': true,
-  'no-cache': true,
+export const NO_CACHE_CONTROL = cacheControl({
+  noStore: true,
+  noCache: true,
 });
 
 // Chat
