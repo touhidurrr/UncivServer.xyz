@@ -1,4 +1,4 @@
-FROM dhi.io/bun:1-dev AS build
+FROM dhi.io/bun:1-alpine-dev AS build
 WORKDIR /build
 
 COPY . .
@@ -8,7 +8,7 @@ RUN bun run build
 ENV NODE_ENV=production
 RUN bun compile
 
-FROM dhi.io/bun:1
+FROM dhi.io/bun:1-alpine
 WORKDIR /touhidurrr/uncivserver
 
 COPY *.map .
