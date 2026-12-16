@@ -1,6 +1,6 @@
 {
   "name": "uncivserver.xyz",
-  "version": "4.70.1",
+  "version": "4.70.2",
   "description": "An Open Source, Free to Play, Unciv Multiplayer Server written in Javascript",
   "keywords": [
     "Bun",
