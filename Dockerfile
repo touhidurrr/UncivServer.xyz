@@ -14,6 +14,8 @@ WORKDIR /touhidurrr/uncivserver
 COPY *.map .
 COPY LICENSE .
 COPY bunfig.toml .
+COPY --from=build /usr/lib/libgcc_s.so.1* /usr/lib/
+COPY --from=build /usr/lib/libstdc++.so.6* /usr/lib/
 COPY --from=build --chmod=+x /build/uncivserver /usr/local/bin/uncivserver
 
 EXPOSE 1557
